@@ -106,7 +106,7 @@ After running the program, enter the requested information.
 ```text
 Enter target extension (e.g. .jpg): .png
 Enter new extension (e.g. .png): .png
-Enter new file name: photo
+Enter new file name: img
 ```
 
 The program will find matching files and rename them sequentially.
@@ -133,10 +133,10 @@ FileFlow/
 ├── file_organizer.py
 │
 └── output/
-    ├── photo-1.png
-    ├── photo-2.png
-    ├── photo-3.png
-    └── photo-4.png
+    ├── img-1.png
+    ├── img-2.png
+    ├── img-3.png
+    └── img-4.png
 ```
 
 ## ⚠️ Important Note

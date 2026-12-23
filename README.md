@@ -119,6 +119,7 @@ The program will find matching files and rename them sequentially.
 FileFlow/
 │
 ├── file_organizer.py
+├── 1.txt
 ├── photo-1.png
 ├── photo-2.png
 ├── photo-3.png
@@ -131,6 +132,7 @@ FileFlow/
 FileFlow/
 │
 ├── file_organizer.py
+├── 1.txt
 │
 └── output/
     ├── img-1.png
